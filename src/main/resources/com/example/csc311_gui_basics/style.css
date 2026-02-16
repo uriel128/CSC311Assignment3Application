@@ -1,0 +1,8 @@
+.nameLabel {
+
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-text-fill: blue;
+    -fx-font-family: Arial;
+
+}
